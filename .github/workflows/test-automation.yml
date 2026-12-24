@@ -282,7 +282,7 @@ jobs:
       - name: Restore Allure History
         # 讓 Allure 原生 Trend 圖（通過率＋測試時長趨勢）跨 RUN 累積：
         # 上一輪 report/history 注入 results 後 generate 會自動延續
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: allure-history
           key: allure-history-${{ github.ref_name }}-${{ github.run_id }}
