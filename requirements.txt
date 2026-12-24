@@ -13,5 +13,5 @@ pytest-dependency==0.6.1
 pytest-env==1.8.4
 tensorflow==2.21.0
 numpy==2.5.4
-scikit-learn==1.9.1
+scikit-learn==1.10.0
 opencv-python==5.0.0.93
