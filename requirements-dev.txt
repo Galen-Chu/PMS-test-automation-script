@@ -5,11 +5,11 @@
 -r requirements.txt
 
 # Code Quality
-pylint==4.1.3
-black==26.10.1
+pylint==4.2.1
+black==26.12.0
 flake8==7.5.0
 bandit==1.9.4
-mypy==2.4.1
+mypy==2.5.0
 
 # Testing
 pytest-cov==7.1.0
@@ -19,9 +19,9 @@ freezegun==1.5.5
 
 # Documentation
 sphinx==9.2.0
-sphinx-rtd-theme==3.1.0
-myst-parser==5.1.0
+sphinx-rtd-theme==3.1.1
+myst-parser==5.2.1
 
 # Development Tools
-ipython==9.17.1
+ipython==9.19.1
 pre-commit==4.7.0
