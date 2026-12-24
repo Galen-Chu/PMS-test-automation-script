@@ -10,7 +10,7 @@ pytest==9.2.0
 selenium==4.52.0
 pytest-xdist==3.8.0
 pytest-dependency==0.6.1
-pytest-env==1.8.4
+pytest-env==1.11.2
 tensorflow==2.21.0
 numpy==2.5.4
 scikit-learn==1.9.1
